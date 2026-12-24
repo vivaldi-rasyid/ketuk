@@ -2,7 +2,7 @@ import Link from "next/link";
 import { logout, startDemo, switchWorkspace } from "@/app/actions";
 import { AutoSubmit } from "@/components/forms";
 import { NavLinks } from "@/components/nav";
-import { Coin, Logo } from "@/components/ui";
+import { Coin, Logo, Maker } from "@/components/ui";
 import { getSession } from "@/lib/auth";
 import { balance } from "@/lib/store";
 export const dynamic = "force-dynamic";
@@ -18,5 +18,6 @@ export default async function AppLayout({ children }: { children: React.ReactNod
         : <><Link href="/login">Sign in</Link><form action={startDemo}><button className="btn small">Try the demo</button></form></>}</div>
     </div></header>
     <main className="wrap wide">{children}</main>
+    <footer className="foot"><div className="wrap wide"><Maker /><p className="small">A portfolio project. The businesses in it are invented.</p></div></footer>
   </div>;
 }

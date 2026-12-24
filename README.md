@@ -4,7 +4,9 @@
 
 **Live demo:** https://ketukporto.vercel.app (choose **Try the demo**, no account needed)
 
-A portfolio project. The idea of selling leads for broken websites exists already (Cluefetch, for example). The name, design, text and code here are new, and teams, shared tokens and projects with a fee split are additions.
+A portfolio project by **Vivaldi Rasyid**. You can reach me on [LinkedIn](https://www.linkedin.com/in/mvivaldirasyid/).
+
+The idea of selling leads for broken websites exists already (Cluefetch, for example). The name, design, text and code here are new, and teams, shared tokens and projects with a fee split are additions.
 
 ## Run it
 
