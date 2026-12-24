@@ -7,14 +7,8 @@ export const Logo = ({ href = "/" }: { href?: string }) => (
     ketuk
   </Link>
 );
-/** Who made this, as the nameplate beside a front door. */
-export const Maker = () => (
-  <div className="maker">
-    <span>Designed and built by</span>
-    <a className="nameplate" href="https://www.linkedin.com/in/mvivaldirasyid/"><b>Vivaldi Rasyid</b> Contact me on LinkedIn</a>
-    <a href="https://github.com/vivaldi-rasyid/ketuk">See the code on GitHub</a>
-  </div>
-);
+/** Who made this, on every page. */
+export const Maker = () => <p className="maker">Ketuk is made by <a href="https://www.linkedin.com/in/mvivaldirasyid/">vivaldi-rasyid</a></p>;
 /** The score as an enamel house number. */
 export const Plate = ({ n, big }: { n: number; big?: boolean }) => <span className={big ? "plate big" : "plate"} aria-label={`Score ${n} of 100`}>{n}</span>;
 export const Tag = ({ p }: { p: Problem }) => <span className={PROBLEMS[p].strong ? "tag strong" : "tag"}>{PROBLEMS[p].label}</span>;
