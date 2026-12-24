@@ -14,7 +14,7 @@ export function Scanner({ signedIn, trades }: { signedIn: boolean; trades: strin
       {r && <section className="report">
         <header><span className={r.status === "problems" ? "plate big" : "plate big ok"}>{r.status === "problems" ? r.score : r.status === "healthy" ? "OK" : "?"}</span><div>
           <h2>{r.status === "healthy" ? "Nothing obvious is wrong" : r.status === "unclear" ? "We couldn’t tell" : `${PROBLEMS[r.problem!].label}. ${PROBLEMS[r.problem!].sign}`}</h2>
-          <p>{new URL(r.finalUrl).hostname}{r.ms > 0 && `, answered in ${(r.ms / 1000).toFixed(1)} seconds`}</p></div></header>
+          <p>{new URL(r.finalUrl).hostname}{r.ms > 0 && `, answered in ${r.ms < 100 ? "under 0.1" : (r.ms / 1000).toFixed(1)} seconds`}</p></div></header>
         {r.note && <p>{r.note}</p>}
         <ul className="finds">{r.findings.map((f) => <li key={f.text} className={PROBLEMS[f.kind].strong ? "strong" : ""}><b>{f.text}</b><span>{f.proof}</span></li>)}</ul>
         {r.status === "problems" && (signedIn ? <details className="own"><summary>Add this business to your pipeline</summary><Form action={addOwn} submit="Add to pipeline"><input type="hidden" name="url" value={r.url} /><Field label="Business name" name="name" required maxLength={80} /><Field label="City" name="city" required maxLength={60} /><div className="field"><label htmlFor="tr">Trade</label><select id="tr" name="trade">{trades.map((t) => <option key={t}>{t}</option>)}</select></div><Field label="Phone, if you have it" name="phone" type="tel" maxLength={30} /></Form></details>

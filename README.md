@@ -2,6 +2,8 @@
 
 "Ketuk" is Indonesian for "knock". It finds local businesses whose website is broken, gives you proof to open the conversation with, and lets a team deliver the fix together.
 
+**Live demo:** https://ketukporto.vercel.app (choose **Try the demo**, no account needed)
+
 A portfolio project. The idea of selling leads for broken websites exists already (Cluefetch, for example). The name, design, text and code here are new, and teams, shared tokens and projects with a fee split are additions.
 
 ## Run it
